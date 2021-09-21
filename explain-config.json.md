@@ -51,6 +51,10 @@ default: "BLACK"
 
 set the Background to black, you can use all 140 html colornames: [W3C HTML Color Names](https://www.w3schools.com/tags/ref_colornames.asp)
 
+##defaultfontcolor
+
+default: "WHITE"
+
 ## boxmarginleft
 
 default: 27
