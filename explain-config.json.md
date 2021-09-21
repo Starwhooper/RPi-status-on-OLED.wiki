@@ -1,8 +1,10 @@
 # The File itself:
 ## copy of current config file
+```
 {
 	"lcddriver": "waveshare144",
 	"backgroundcolor": "BLACK",
+	"defaultfontcolor": "WHITE",
 	"boxmarginleft": 27,
 	"components": [
 		"hostname",
@@ -29,6 +31,7 @@
 	"scrollingtextwait": 5,
 	"ttffont": "/opt/RPi-status-on-OLED/font/Courier Prime Bold.ttf"
 }
+```
 
 ## structur
 
